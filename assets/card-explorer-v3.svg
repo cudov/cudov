@@ -15,10 +15,10 @@
     <text x="67" y="56" font-size="13" font-weight="700" fill="#8e2a58" text-anchor="middle">WIP</text>
     <text x="36" y="108" font-size="30" font-weight="700" fill="#37305c">File explorer</text>
     <text x="36" y="142" font-size="30" font-weight="700" fill="#37305c">for Windows</text>
-    <text x="36" y="178" font-size="15" fill="#37305c" fill-opacity="0.7">Trying for pretty, quick and light.</text>
-    <text x="36" y="204" font-size="13" fill="#8e2a58">Rust · Tauri · windows-rs · window-vibrancy</text>
+    <text x="36" y="178" font-size="18" fill="#37305c" fill-opacity="0.9">Trying for pretty, quick and light.</text>
+    <text x="36" y="207" font-size="15" fill="#8e2a58">Rust · Tauri · windows-rs · window-vibrancy</text>
 
-    <g transform="translate(430 34)">
+    <g transform="translate(448 20) scale(.84)">
       <rect width="380" height="230" rx="12" fill="#fff" fill-opacity="0.78" stroke="#fff"/>
       <rect x="12" y="10" width="92" height="22" rx="6" fill="#6a6290" fill-opacity="0.16"/>
       <rect x="110" y="10" width="70" height="22" rx="6" fill="#6a6290" fill-opacity="0.06"/>
@@ -49,6 +49,6 @@
       </g>
     </g>
     <rect x="750" y="214" width="76" height="20" rx="10" fill="#fff" fill-opacity="0.9"/>
-    <text x="817" y="228" font-size="10" fill="#37305c" fill-opacity="0.65" text-anchor="end">concept art</text>
+    <text x="817" y="228" font-size="12" fill="#37305c" fill-opacity="0.8" text-anchor="end">concept art</text>
   </g>
 </svg>
