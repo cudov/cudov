@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Animated wallpapers for Windows, planned. Concept illustration.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1c2b"/><stop offset="1" stop-color="#171226"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2a6e"/><stop offset="1" stop-color="#f08a5d"/>
+    </linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="clip"><rect width="840" height="240" rx="18"/></clipPath>
+    <clipPath id="screen"><rect width="330" height="170" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .w1 { animation: wave 7s linear infinite; }
+    .w2 { animation: wave 11s linear infinite; }
+    @keyframes wave { to { transform: translateX(-220px); } }
+    @media (prefers-reduced-motion: reduce) { .w1, .w2 { animation: none; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="240" fill="url(#bg)"/>
+    <circle cx="650" cy="190" r="100" fill="#1d9ec2" opacity="0.45" filter="url(#blur)"/>
+
+    <rect x="36" y="38" width="86" height="26" rx="13" fill="#6fd0e8" fill-opacity="0.16" stroke="#6fd0e8" stroke-opacity="0.7"/>
+    <text x="79" y="56" font-size="13" font-weight="700" fill="#9fe4f5" text-anchor="middle">PLANNED</text>
+    <text x="36" y="108" font-size="30" font-weight="700" fill="#fff">Animated wallpapers</text>
+    <text x="36" y="142" font-size="30" font-weight="700" fill="#fff">for Windows</text>
+    <text x="36" y="178" font-size="15" fill="#fff" fill-opacity="0.7">Hoping to be gentle on CPU, RAM and battery.</text>
+    <text x="36" y="204" font-size="13" fill="#9fe4f5">GIF / video · auto-pause for games and fullscreen</text>
+
+    <g transform="translate(468 34)">
+      <g clip-path="url(#screen)">
+        <rect width="330" height="170" fill="url(#sky)"/>
+        <circle cx="240" cy="66" r="28" fill="#ffd9a0"/>
+        <path class="w2" d="M0 110q55-30 110 0t110 0t110 0t110 0t110 0V170H0Z" fill="#6b4a9e" opacity="0.85"/>
+        <path class="w1" d="M0 132q55-24 110 0t110 0t110 0t110 0t110 0V170H0Z" fill="#241c4d"/>
+        <rect x="95" y="144" width="140" height="18" rx="9" fill="#fff" fill-opacity="0.22"/>
+        <g fill="#fff" fill-opacity="0.85">
+          <rect x="108" y="149" width="8" height="8" rx="2"/><rect x="126" y="149" width="8" height="8" rx="2"/>
+          <rect x="144" y="149" width="8" height="8" rx="2"/><rect x="162" y="149" width="8" height="8" rx="2"/>
+        </g>
+      </g>
+      <rect width="330" height="170" rx="12" fill="none" stroke="#fff" stroke-opacity="0.3" stroke-width="2"/>
+      <path d="M145 171h40l6 16h-52Z" fill="#fff" fill-opacity="0.18"/>
+    </g>
+    <text x="818" y="228" font-size="10" fill="#fff" fill-opacity="0.65" text-anchor="end">concept art</text>
+  </g>
+</svg>

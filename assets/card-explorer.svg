@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="File explorer for Windows, work in progress. Concept illustration.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24150f"/><stop offset="1" stop-color="#141320"/>
+    </linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+    <clipPath id="clip"><rect width="840" height="240" rx="18"/></clipPath>
+  </defs>
+  <style>text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }</style>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="240" fill="url(#bg)"/>
+    <circle cx="650" cy="60" r="100" fill="#e0601f" opacity="0.5" filter="url(#blur)"/>
+
+    <rect x="36" y="38" width="62" height="26" rx="13" fill="#ff9b52" fill-opacity="0.18" stroke="#ff9b52" stroke-opacity="0.7"/>
+    <text x="67" y="56" font-size="13" font-weight="700" fill="#ffb782" text-anchor="middle">WIP</text>
+    <text x="36" y="108" font-size="30" font-weight="700" fill="#fff">File explorer</text>
+    <text x="36" y="142" font-size="30" font-weight="700" fill="#fff">for Windows</text>
+    <text x="36" y="178" font-size="15" fill="#fff" fill-opacity="0.7">Trying for pretty, quick and light.</text>
+    <text x="36" y="204" font-size="13" fill="#ffb782">Rust · Tauri · windows-rs · window-vibrancy</text>
+
+    <g transform="translate(430 34)">
+      <rect width="380" height="230" rx="12" fill="#fff" fill-opacity="0.09" stroke="#fff" stroke-opacity="0.2"/>
+      <rect x="12" y="10" width="92" height="22" rx="6" fill="#fff" fill-opacity="0.16"/>
+      <rect x="110" y="10" width="70" height="22" rx="6" fill="#fff" fill-opacity="0.06"/>
+      <circle cx="326" cy="21" r="4" fill="#fff" fill-opacity="0.35"/>
+      <circle cx="344" cy="21" r="4" fill="#fff" fill-opacity="0.35"/>
+      <circle cx="362" cy="21" r="4" fill="#ff9b52"/>
+      <rect x="12" y="42" width="356" height="24" rx="8" fill="#000" fill-opacity="0.25"/>
+      <circle cx="28" cy="54" r="5" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="1.5"/>
+      <path d="M32 58l4 4" stroke="#fff" stroke-opacity="0.5" stroke-width="1.5"/>
+      <g fill="#fff" fill-opacity="0.22">
+        <rect x="16" y="82" width="54" height="8" rx="4"/><rect x="16" y="104" width="42" height="8" rx="4"/>
+        <rect x="16" y="126" width="60" height="8" rx="4"/><rect x="16" y="148" width="36" height="8" rx="4"/>
+      </g>
+      <g transform="translate(100 80)">
+        <path id="f" d="M0 8a6 6 0 0 1 6-6h14l7 7h25a6 6 0 0 1 6 6v27a6 6 0 0 1-6 6H6a6 6 0 0 1-6-6Z" fill="#f2a13c"/>
+        <use href="#f" x="90"/><use href="#f" x="180"/>
+        <g fill="#fff" fill-opacity="0.8">
+          <rect x="0" y="68" width="58" height="52" rx="7" fill-opacity="0.18"/>
+          <rect x="90" y="68" width="58" height="52" rx="7" fill-opacity="0.18"/>
+          <rect x="180" y="68" width="58" height="52" rx="7" fill-opacity="0.18"/>
+          <rect x="8" y="132" width="42" height="6" rx="3" fill-opacity="0.3"/>
+          <rect x="98" y="132" width="42" height="6" rx="3" fill-opacity="0.3"/>
+          <rect x="188" y="132" width="42" height="6" rx="3" fill-opacity="0.3"/>
+        </g>
+        <path d="M10 108l14-18 10 12 6-7 10 13Z" fill="#6fd0e8"/>
+        <circle cx="119" cy="94" r="12" fill="#a78bfa"/>
+        <path d="M200 82l18 12-18 12Z" fill="#ff9b52"/>
+      </g>
+    </g>
+    <rect x="750" y="214" width="76" height="20" rx="10" fill="#000" fill-opacity="0.7"/>
+    <text x="817" y="228" font-size="10" fill="#fff" fill-opacity="0.65" text-anchor="end">concept art</text>
+  </g>
+</svg>
