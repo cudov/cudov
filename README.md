@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="./assets/banner-v2.svg" alt="cudov: tinkering with lightweight tools for Windows" width="100%" />
+<img src="./assets/banner-v3.svg" alt="cudov: tinkering with lightweight tools for Windows" width="100%" />
 
 <p><em>Hi, I'm an anonymous indie dev. Things here are just getting started.</em></p>
 
 <p>
-  <img src="https://img.shields.io/badge/Rust-b7410e?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Tauri-1c8fa3?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Windows-0067b8?style=for-the-badge" alt="Windows" />
+  <img src="https://img.shields.io/badge/Rust-c2477a?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Tauri-7a62c4?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+  <img src="https://img.shields.io/badge/Windows-2b7798?style=for-the-badge" alt="Windows" />
 </p>
 
 </div>
 
 ## 🛠️ What I'm building
 
-<img src="./assets/card-explorer.svg" alt="File explorer for Windows (WIP), built with Rust, Tauri, windows-rs and window-vibrancy" width="100%" />
+<img src="./assets/card-explorer-v2.svg" alt="File explorer for Windows (WIP), built with Rust, Tauri, windows-rs and window-vibrancy" width="100%" />
 
 <details>
 <summary><b>What I'm aiming for</b></summary>
@@ -30,7 +30,7 @@ The idea is something as pretty as modern explorers, while trying to stay fast a
 
 <br>
 
-<img src="./assets/card-wallpaper.svg" alt="Animated wallpapers for Windows (planned), GIF or video, auto-pause for games and fullscreen apps" width="100%" />
+<img src="./assets/card-wallpaper-v2.svg" alt="Animated wallpapers for Windows (planned), GIF or video, auto-pause for games and fullscreen apps" width="100%" />
 
 <br>
 
@@ -53,8 +53,8 @@ The idea is something as pretty as modern explorers, while trying to stay fast a
 <img src="https://skillicons.dev/icons?i=rust,tauri" alt="Rust, Tauri" />
 
 <p>
-  <img src="https://img.shields.io/badge/windows--rs-b7410e?style=flat-square&logo=rust&logoColor=white" alt="windows-rs" />
-  <img src="https://img.shields.io/badge/window--vibrancy-b7410e?style=flat-square&logo=rust&logoColor=white" alt="window-vibrancy" />
+  <img src="https://img.shields.io/badge/windows--rs-c2477a?style=flat-square&logo=rust&logoColor=white" alt="windows-rs" />
+  <img src="https://img.shields.io/badge/window--vibrancy-7a62c4?style=flat-square&logo=rust&logoColor=white" alt="window-vibrancy" />
 </p>
 
 </div>
