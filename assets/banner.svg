@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="cudov: fast, light, beautiful">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17121f"/>
+      <stop offset="1" stop-color="#0f1b2a"/>
+    </linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="24"/>
+    </clipPath>
+    <style>
+      .blob { animation: drift 12s ease-in-out infinite alternate; }
+      .b2 { animation-delay: -4s; }
+      .b3 { animation-delay: -8s; }
+      @keyframes drift { from { transform: translate(-30px, -10px); } to { transform: translate(40px, 18px); } }
+      @media (prefers-reduced-motion: reduce) { .blob { animation: none; } }
+      text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; text-anchor: middle; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <g filter="url(#blur)" opacity="0.75">
+      <circle class="blob" cx="260" cy="90" r="110" fill="#d9581e"/>
+      <circle class="blob b2" cx="920" cy="220" r="125" fill="#1f9fc4"/>
+      <circle class="blob b3" cx="700" cy="40" r="80" fill="#7a4fd0"/>
+    </g>
+    <rect x="340" y="62" width="520" height="176" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="600" y="154" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="3">cudov</text>
+    <text x="600" y="201" font-size="22" fill="#ffffff" fill-opacity="0.75" letter-spacing="2">fast · light · beautiful</text>
+  </g>
+</svg>
