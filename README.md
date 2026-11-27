@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="cudov: tinkering with lightweight tools for Windows" width="100%" />
+<img src="./assets/banner-v2.svg" alt="cudov: tinkering with lightweight tools for Windows" width="100%" />
 
 <p><em>Hi, I'm an anonymous indie dev. Things here are just getting started.</em></p>
 
